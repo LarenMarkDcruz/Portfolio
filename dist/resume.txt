@@ -13,19 +13,19 @@ Professional Experience
 Cisco Systems Canada Co. – Splunk (remote) 	Vancouver, BC
 Site Reliability Engineer - Software Developer	June 2025 - Present
 Work with Kubernetes and Go in a DevOps-focused site reliability role.
-Own Python backend development and API integration for the Splunk Enterprise Security Health App, automating upgrade validation and delivering updates across active release lines.
-Designed reusable workflows for Health App test automation, saving 2 hours of testing time and streamlining developer workflows.
+Own Python backend development and API integration, automating upgrade validation and delivering updates across active release lines.
+Designed reusable workflows for test automation, saving 2 hours of testing time and streamlining developer workflows.
 Develop and refine debugging workflows, incorporating new bug findings and diagnostic steps to accelerate issue investigation and enhancements.
 Remediated security vulnerabilities and backported fixes across release branches to protect customers using older versions.
-Extend ArgoUI and Puppet infrastructure checks and installation before Health App activation; use mtail to extract log-derived metrics for observability.
-Maintained and patched TruStar services using SaltStack, then completed service deprecation and retirement.
+Extend infrastructure checks and installation workflows in ArgoUI and Puppet; use mtail to extract log-derived metrics for observability.
+Maintained and patched services using SaltStack, then completed service deprecation and retirement.
 Integrated backend infrastructure details into Slack notifications and GitLab CI jobs, reporting operational insights to improve engineering visibility.
 Resolved pre- and post-check pipeline failures blocking customer upgrades; optimize GitLab CI/CD jobs, security scans, and runners to improve release reliability.
 Perform root-cause analysis of production incidents, including race conditions and infrastructure failures; debug backend code and logs, fix issues within team ownership, and escalate to the relevant team to minimize upgrade downtime.
 Received an Outstanding Achievement Award from a Cisco/Splunk Vice President for internal app ownership, security remediation, and release-pipeline recovery.
 
 Skip	Toronto, ON
-Software Developer (remote)	November 2022 - September 2024
+Software Developer (remote)	November 2022 - May 2024
 Automated courier scheduling workflows as part of the couriers’ scheduling team.
 Developed Java and Python microservices and REST APIs using Onion Architecture, improving service performance by 15%.
 Built responsive React and TypeScript interfaces for restaurant services and integrated Keycloak authentication and access control.

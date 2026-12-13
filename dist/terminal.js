@@ -73,11 +73,10 @@ const COMMAND_HELP_LINES = Object.freeze([
     'pwd                    show the sandbox working directory',
     'open github            open my GitHub profile',
     'open linkedin          open my LinkedIn profile',
-    'open resume            open the Google Docs résumé',
     'open youtube           listen to my songs on YouTube',
     'cd beyond              hobbies and contact (alias: cd contact)',
     'Work: filter projects and select a filename for its notes.',
-    'Résumé: expand earlier experience or view the linked document.',
+    'Résumé: expand earlier experience for more roles.',
     'Tabs and theme pickers also work with mouse or keyboard.',
     '',
     'CUSTOMIZE YOUR VIEW — colors apply during this visit',
@@ -146,7 +145,7 @@ function resolveSection(destination) {
 
 /** Navigate within the site or open a supplied profile. @param {object} request @returns {string} */
 function openDestination({ command, destination, navigate }) {
-  const externalLinks = { github: '#home a[href*="github.com"]', linkedin: '#home a[href*="linkedin.com"]', resume: '#resume a[href*="docs.google.com"]', youtube: '#beyond a[href*="youtube.com"]' };
+  const externalLinks = { github: '#home a[href*="github.com"]', linkedin: '#home a[href*="linkedin.com"]', youtube: '#beyond a[href*="youtube.com"]' };
   if (command === 'open' && externalLinks[destination]) {
     const link = document.querySelector(externalLinks[destination]);
     const openedWindow = window.open(link.href, '_blank');

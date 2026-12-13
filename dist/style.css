@@ -312,21 +312,6 @@ body[data-appearance=light] #home h1 { color: var(--text); text-shadow: none; }
   .terminal-content { padding: 12px; }
 }
 
-.resume-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 20px;
-  color: var(--text);
-  font-weight: 500;
-  text-shadow: none;
-}
-.resume-link:hover { color: var(--bright); text-decoration: underline; text-underline-offset: 5px; }
-body[data-appearance=light] .resume-link { color: var(--text); text-shadow: none; }
-@media (prefers-contrast: more) {
-  .resume-link, body[data-appearance=light] .resume-link { text-shadow: none; }
-}
-
 /* Solid surfaces keep the terminal calm in every display mode. */
 body { background-image: none; }
 body[data-appearance=navy] { --bg: #0f0f23; }

@@ -56,10 +56,6 @@ The site offers black, midnight navy (#0f0f23), and warm-paper terminal modes, w
 
 An experimental CSS HDR enhancement brightens the name, role, and brand only when the browser supports Rec. 2100 linear colors and reports a high dynamic range display. Other browsers use normal colors. Actual HDR output depends on the browser, operating system, display, and its settings; local browser checks cannot verify physical luminance.
 
-## Résumé link
-
-The résumé link sits below the coffee illustration, without a shimmer or bright white glow. `open resume` opens the same Google Doc. The footer has been removed. To make the document accessible to visitors, set its General access to **Anyone with the link → Viewer**.
-
 ## Website terminal
 
 The command line docks at the bottom behind one subtle top divider. On desktop it occupies 25% of the viewport, with a 180px minimum and 320px maximum. The page reserves that space so content remains reachable. Terminal history scrolls independently while the input stays visible. Mobile starts with a compact prompt; expand it to read history, or submit a command to expand automatically. The collapse button keeps the prompt available. Enter `/help` or `help` for website navigation, appearance controls, and sandbox examples. A locally bundled just-bash interpreter runs Bash syntax in a worker with an in-memory filesystem.
@@ -73,7 +69,7 @@ The command line docks at the bottom behind one subtle top divider. On desktop i
 | Bash syntax | Pipes, redirects, variables, globbing, loops, scripts, `sed`, `awk`, `jq`, `sort`, `uniq` |
 | Terminal | `/help`, `history`, `whoami`, `clear` |
 
-`cd resume` opens the résumé section; `open resume` opens the Google Doc in a new tab. Popup blockers may require using the page link instead. Arrow keys recall session history. Tab completes commands and supported website arguments; Shift+Tab leaves the field. Ctrl+L clears output. Ctrl+C stops a running worker and resets the virtual filesystem, or clears unfinished input when idle.
+`cd resume` and `open resume` both open the résumé section. Arrow keys recall session history. Tab completes commands and supported website arguments; Shift+Tab leaves the field. Ctrl+L clears output. Ctrl+C stops a running worker and resets the virtual filesystem, or clears unfinished input when idle.
 
 Output scrolls in a bounded area. The `visit:~/main.cpp $` prompt follows the active tab filename and shows scratch-directory paths while exploring the sandbox. Click unused terminal space to type; an underscore marks the empty prompt. Keyboard focus uses an underline instead of a dotted rectangle. Foreground, background, and accents accept browser-supported CSS colors. `/color` validates every supplied color before changing anything. Visitors can choose any colors, including low-contrast combinations; `reset` restores the palette. The `font` command selects bundled Source Code Pro, browser families, or locally installed fonts. Choosing a palette or display mode resets custom colors. Custom colors, virtual files, and history last for the current visit. Fonts persist locally; reload restores Matrix green.
 
