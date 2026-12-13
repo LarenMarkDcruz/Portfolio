@@ -25,7 +25,7 @@ Perform root-cause analysis of production incidents, including race conditions a
 Received an Outstanding Achievement Award from a Cisco/Splunk Vice President for internal app ownership, security remediation, and release-pipeline recovery.
 
 Skip	Toronto, ON
-Software Developer (remote)	November 2022 - May 2024
+Software Developer (remote)	November 2022 - May 2025
 Automated courier scheduling workflows as part of the couriers’ scheduling team.
 Developed Java and Python microservices and REST APIs using Onion Architecture, improving service performance by 15%.
 Built responsive React and TypeScript interfaces for restaurant services and integrated Keycloak authentication and access control.
